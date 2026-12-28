@@ -1,0 +1,14 @@
+
+{
+  "schema_version": 1,
+  "name": "phase5-test-skill",
+  "version": "1.0.0",
+  "description": "A metadata-only test skill for Phase 5 Dynamic Skill Registry.",
+  "license": "MIT",
+  "cost_class": "free",
+  "capabilities": [
+    "demo.phase5_test"
+  ],
+  "permissions": [],
+  "colab_requirements": []
+}
